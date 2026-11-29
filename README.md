@@ -1,16 +1,57 @@
-# React + Vite
+# Together ❤️
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Together is a voice-first AI communication companion designed to make communication, sharing and meaningful moments easier for couples.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Together explores how voice-based interaction can support everyday communication through a friendly companion named Toto.
 
-## React Compiler
+## Main Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Together Space:** A shared space for couples.
+- **Private Space:** A personal interaction space with Toto.
+- **Likeables:** Explore preferences shared with consent.
+- **Memory:** Revisit meaningful memories.
+- **Calendar:** Keep track of special dates.
+- **Record:** Explore an additional feature for recording.
 
-## Expanding the Oxlint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React 19
+- Vite 8
+- JavaScript
+- CSS
+
+## Run Locally
+
+Requirements: Node.js 22.12 or newer and npm.
+
+1. Clone the repository:
+
+   `git clone https://github.com/jenefajane/Together-App.git`
+
+2. Open the project folder:
+
+   `cd Together-App`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL displayed in the terminal.
+
+## Prototype Notice
+
+Together is a prototype created to demonstrate the concept and user experience. Some features and interactions may be simulated and are not connected to a production backend or live account system.
+
+## Build
+
+Run `npm run build` to create a production build.
+
+---
+
+Created with care for meaningful connections. ❤️
