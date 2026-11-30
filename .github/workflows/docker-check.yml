@@ -1,0 +1,35 @@
+name: Docker startup check
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  test-docker:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get project code
+        uses: actions/checkout@v4
+
+      - name: Build and start Together
+        run: |
+          docker compose up --build -d || {
+            docker compose logs
+            exit 1
+          }
+
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://localhost:5173/ > /dev/null; then
+              echo "SUCCESS: Together is responding!"
+              exit 0
+            fi
+            sleep 2
+          done
+
+          docker compose logs
+          exit 1
+
+      - name: Stop containers
+        if: always()
+        run: docker compose down
